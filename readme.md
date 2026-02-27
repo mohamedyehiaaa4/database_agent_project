@@ -11,6 +11,7 @@ Clone the repository or copy the project directory to the new machine:
 
 
 git clone <https://github.com/mohamedyehiaaa4/database_agent_project.git> Student_db_project
+
 cd Student_db_project
 
 or if you copied the folder manually, `cd` into it.
@@ -21,11 +22,9 @@ It is best to keep project dependencies separate:
 
 
 python -m venv venv              # create the environment
+
 .\venv\Scripts\activate          # activate it
 
-
-On the first use you may need to allow the script to run:
-`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`.
 
 ## Install requirements
 
